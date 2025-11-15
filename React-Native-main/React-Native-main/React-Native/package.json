@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "expo": "^54.0.2",
+    "expo-dev-client": "~6.0.12",
+    "react-dom": "19.1.0",
+    "react-native-web": "^0.21.0"
+  }
+}
